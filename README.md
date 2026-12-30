@@ -10,6 +10,12 @@
 
 Profitability in global retail depends on the interaction of sales volume, discounting, operating costs and market characteristics. This collaborative project uses applied regression analysis to investigate the factors associated with profit and to explore the implications of discounting on high-value orders.
 
+## Individual Contribution — Manuella Naoussi
+
+My main contributions focused on data preparation, exploratory analysis, regression modeling, assumption checking, statistical transformations, variable selection, and the implementation and interpretation of Weighted Least Squares.
+
+Throughout the project, I collaborated with my teammate, Niya Antoine, who supported the review and verification of our analyses and findings. This experience strengthened my skills in statistical modeling, problem-solving, collaborative research, and communicating business insights.
+
 ## Data
 
 The original analysis used the **Global Superstore dataset**, with 51,290 retail transactions across seven markets: Africa, APAC, Canada, EMEA, EU, LATAM and US. Three observations were excluded following influence diagnostics and sensitivity analysis, leaving 51,287 observations.
