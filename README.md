@@ -3,6 +3,7 @@
 **Spring 2026 · STAT 7210 Applied Regression Analysis · Kennesaw State University**
 
 **Team:**  Manuella Naoussi and Niya Antoine
+
 **Faculty advisor:** Dr. Lauren Matheny
 
 ## Project Overview
